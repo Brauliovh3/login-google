@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   description: 'Aplicación de ejemplo con autenticación de Google',
 }
 
+// Layout principal con integración de autenticación de Google
 export default function RootLayout({
   children,
 }: {
