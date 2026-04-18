@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { GoogleLogin, GoogleOAuthProvider } from '@react-oauth/google'
 
+// Componente de página principal con implementación de login con Google OAuth
 export default function Home() {
   const [user, setUser] = useState<any>(null)
   const clientId = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID || ''
